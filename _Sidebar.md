@@ -2,6 +2,6 @@
 
 * [[Home]]
 * [[Software Compatibility]]
-* [[Installation]]
+* [[Installation and Use]]
 * [[Troubleshooting]]
 * [License](../../secondary_risk/blob/master/LICENSE)
