@@ -1,1 +1,1 @@
-[[Home]] | [[Installation]] | [[Troubleshooting]] | &copy;2018 University of Wisconsin Board of Regents
+[[Home]] | [[Installation and Use]] | [[Troubleshooting]] | &copy;2018 University of Wisconsin Board of Regents
