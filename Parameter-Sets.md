@@ -12,7 +12,7 @@ For an example of the format of this file, see the default parameter set file [D
 
 ## Header Row
 
-The first line of the parameter file must contain the variable names for each column. It is required that one column be named `Site`, and populated with strings containing different body sites/organs for which risk will be computed.
+The first line of the parameter file must contain the variable names for each column. It is required that one column be named `Site` and populated with strings containing different body sites/organs for which risk will be computed.
 
 ## Exposed Age
 
