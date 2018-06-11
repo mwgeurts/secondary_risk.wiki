@@ -20,7 +20,7 @@ To apply the exposed/attained age model, the parameter set file must contain col
 
 ## Gender Ratio
 
-To apply gender-specific model parameters, the parameter set file can include a `GenderRatio` column. If present, the stored parameters correspond to the Male values, while the ratio scales the risk variable (`Alpha1`) if the gender is set to Female. If a given site applies only to Females (such as ovaries), enter the Female values in the file and specify `Inf` as the `GenderRatio`. Alternatively, if a site applies only to males, enter `0` for `GenderRatio`.
+To apply gender-specific model parameters, the parameter set file can include a `GenderRatio` column. If present, the stored parameters correspond to the Male values, while the ratio scales the risk variable `Alpha1` if the gender is set to Female. If a given site applies only to Females (such as ovaries), enter the Female values in the file and specify `Inf` as the `GenderRatio`. Alternatively, if a site applies only to males, enter `0` for `GenderRatio`.
 
 ## UNSCEAR LQ
 
