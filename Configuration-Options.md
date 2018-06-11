@@ -1,0 +1,18 @@
+The file [config.txt](https://github.com/mwgeurts/water_tank/blob/master/config.txt) contains all configuration options for the tool. Each key/value option is listed on a line in the file, with an equals sign separating the key and value. During file load, all white space before or after the keys and values is stripped, as well as any comments (lines starting with the % sign). Some values are numerical, while others are specific strings. The following table lists each setting key, available options for value, and a short description.
+
+| Setting | Value | Description |
+|---------|-------|-------------|
+| DEFAULT_PATH | folder path string or `userpath` | DEFAULT_PATH is the initial path that the **Browse** button will point to. It should be a relative (to this file) or absolute path, or `userpath` in which case the path will be set to the MATLAB-configured userpath. |
+| DEFAULT_ALPHA | float between 0 and 1 | DEFAULT_ALPHA is the initial transparency to use for isodose display, as a fraction (0.4 = 40% transparency) |
+| PARAM_PATH | folder path string or `uigetdir` | PARAM_PATH defines the folder containing the parameters. Can also be set to 'uigetdir', in which the user will be prompted when the application loads. |
+| DEFAULT_MODEL | string | DEFAULT_MODEL specifies the default model to be loaded when the application is launched. Call `ApplyRiskModel()` with no input arguments to see a list of available options. |
+| DEFAULT_PARAM | string | DEFAULT_PARAM specified the default parameter set to be loaded when the application is launched. The value should correspond to the file name (minus extension, with underscores replaced by spaces) of a [[Parameter Set|Parameter Sets]] file stored in the PARAM_PATH variable specified above. |
+| INCLUDE_AGE | boolean 0 or 1 | INCLUDE_AGE specifies whether the [[Exposed Age]] model will be enabled (1) or disabled (0) when the application is launched. |
+| DEFAULT_AGE_E | integer | DEFAULT_AGE_E specifies the default exposed age, in years, that is displayed when the application is launched. See [[Exposed Age]] for more information. |
+| DEFAULT_AGE_A | integer | DEFAULT_AGE_A specifies the default attained age, in years, that is displayed when the application is launched. See [[Exposed Age]] for more information. |
+| INCLUDE_LEAKAGE | boolean 0 or 1 | INCLUDE_LEAKAGE specifies whether the [[Head Leakage]] model will be enabled (1) or disabled (0) when the application is launched. |
+| DEFAULT_FRACTIONS | integer | DEFAULT_FRACTIONS sets the number of fractions to divide the dose by when plotting the site risks, in the absence of a loaded plan. Once a plan is loaded, the planned fractions will override this value. |
+| MATCH_THRESHOLD | float between 0 and 1 | MATCH_THRESHOLD sets the Levenshtein distance threshold (expressed as a fraction of the string length) above which the closest match is rejected. |
+| ALPHA | float between 0 and 1 | ALPHA is the default type I error probability as a fraction to be used when computing model [[Uncertainty]]. A value of 0.05 corresponds to a 95% confidence interval. |
+| NUM_SIMULATIONS | integer | NUM_SIMULATIONS is the default number of simulations to run when computing model [[Uncertainty]]. More iterations will result in a more accurate confidence interval. |
+| UNCERTAINTY_TYPE | string | UNCERTAINTY_TYPE specifies the uncertainty model to be used during model [[Uncertainty]] computation. See the documentation in `SimulateUncertainty.m` information on available models. |
