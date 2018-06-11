@@ -4,7 +4,7 @@
 * [[Software Compatibility]]
 * [[Installation and Use]]
 * [[Configuration Options]]
-* [[Parameters Files]]
+* [[Parameter Files]]
 * [[Troubleshooting]]
 * [License](../../secondary_risk/blob/master/LICENSE)
 
