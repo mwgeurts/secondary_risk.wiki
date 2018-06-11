@@ -28,4 +28,4 @@ The following variables must be specified when using the UNSCEAR LQ model: `Alph
 
 ## Other File Formats
 
-This tool uses the MATLAB [readtable()](https://www.mathworks.com/help/matlab/ref/readtable.html) function with Column headings to load the parameter set files. As such, the parameter set files can be in any format supported by this function, including .txt, .dat, or .csv text files, or .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, or .ods spreadsheet files.
+This tool uses the MATLAB [readtable()](https://www.mathworks.com/help/matlab/ref/readtable.html) function with Column headings to load the parameter set files. As such, the parameter set files can be in any format supported by this function, including .txt, .dat, or .csv text files or .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, or .ods spreadsheet files.
