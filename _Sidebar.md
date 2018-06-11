@@ -9,5 +9,5 @@
 ### Models
 
 * [[UNSCEAR LQ]]
-* [[Expose Age]]
+* [[Exposed Age]]
 * [[Head Leakage]]
