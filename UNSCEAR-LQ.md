@@ -2,6 +2,6 @@ The UNSCEAR LQ model is a Linear-Quadratic (LQ) competition model referenced by 
 
 `Risk = (Alpha1 * Dose + Beta1 * Dose^2 / n) * exp(-Alpha2 * Dose - Beta2 * Dose^2 / n)`
 
-The value of `Dose` may be considered uniform across a given anatomical site, such as in the case of [[Head Leakage]], or it may be heterogenous as described by a structure-delineated region of the DICOM RT dose volume. In the latter case, the risk is weighted by weighting the risk from each voxel [[(Daşu 2005a, Schneider 2005)|References]], according to the following equation where `D_i` is the dose to voxel `i` and `w_i` is the volume of that voxel:
+The value of `Dose` may be considered uniform across a given anatomical site, such as in the case of [[Head Leakage]], or it may be heterogenous as described by a structure-delineated region of the DICOM RT dose volume. In the latter case, the risk is weighted by weighting the risk from each voxel [[(Daşu 2005a, Schneider 2005)|References]], according to the following equation where `D_i` and `w_i` are the dose and volume for voxel `i`, respectively, summed across `i`:
 
 `Risk = sum(w_i * Risk(D_i))/sum(w_i)`
