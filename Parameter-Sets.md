@@ -16,7 +16,7 @@ The first line of the parameter file must contain the variable names for each co
 
 ## Exposed Age
 
-To apply the exposed/attained age model, the parameter set file must contain columns named `GammaE` and `GammaA`, with values for each site. See [[Exposed Age]] for a description of the these variables.
+To apply the exposed/attained age model, the parameter set file must contain columns named `GammaE` and `GammaA`, with values for each site. See [[Exposed Age]] for a description of the these variables. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `GammaE` and `GammaA` are taken from Table A.4.7 of ICRP 103, columns 4 and 5, respectively.
 
 ## Gender Ratio
 
