@@ -1,0 +1,1 @@
+1. ICRP, 2007. [The 2007 Recommendations of the International Commission on Radiological Protection](http://www.icrp.org/publication.asp?id=ICRP%20Publication%20103). ICRP Publication 103. Ann. ICRP 37 (2-4).
