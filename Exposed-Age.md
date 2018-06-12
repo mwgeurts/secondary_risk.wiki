@@ -1,4 +1,4 @@
-Risk dependence on exposed age can be optionally modeled by selecting the "Consider Age" checkbox. When enabled, the risk for each anatomic site is scaled for changes in the progression phase of carcinogenic risk according to the following equation [[(Daşu 2017)|References]], where `GammaE` and `GammaA` are model parameters, `AgeX` is the age of exposure, and `AgeA` is the attained or follow up date, both in years.
+Risk dependence on exposed age can be optionally modeled by selecting the "Consider Age" checkbox. When enabled, the risk for each anatomic site is scaled for changes in the progression phase of carcinogenic risk according to the following equation [[(Daşu 2017)|References]], where `GammaE` and `GammaA` are model parameters. `AgeX` is the age of exposure, and `AgeA` is the attained or follow up date, both in years.
 
 `mu = exp(GammaE * (AgeE - 30)/10 + GammaA * ln(AgeA / 70))`
 
