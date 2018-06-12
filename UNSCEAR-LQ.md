@@ -1,0 +1,1 @@
+The UNSCEAR LQ model is a Linear-Quadratic (LQ) competition model referenced by the United Nations Scientific Committee on the Effects of Atomic Radiation (UNSCEAR), modified for the effects of fractionation by Dasu et al [[(2005, 2017)|References]].
