@@ -14,7 +14,7 @@ If a CUDA-compatible graphics card is installed with appropriate drivers, and th
 
 ## MATLAB Version
 
-Due to the use of some newer MATLAB functions, this application requires MATLAB R2016a or newer. If you have an older version of MATLAB, contact the author to obtain a compiled version. This application has been validated with version R2017b.
+Due to the use of some newer MATLAB functions, this application requires MATLAB R2016b or newer. If you have an older version of MATLAB, contact the author to obtain a compiled version. This application has been validated with version R2017b.
 
 ## MATLAB Toolboxes
 
