@@ -16,15 +16,15 @@ The first line of the parameter file must contain the variable names for each co
 
 ## Exposed Age
 
-To apply the exposed/attained age model, the parameter set file must contain columns named `GammaE` and `GammaA`, with values for each site. See [[Exposed Age]] for a description of the these variables. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `GammaE` and `GammaA` are taken from Table A.4.7 of ICRP 103, columns 4 and 5, respectively.
+To apply the exposed/attained age model, the parameter set file must contain columns named `GammaE` and `GammaA`, with values for each site. See [[Exposed Age]] for a description of the these variables. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `GammaE` and `GammaA` are taken from Table A.4.7 of [[ICRP 103|References]], columns 4 and 5, respectively. Where multiple values are listed in Table A.4.7 for different age groups, the largest is used.
 
 ## Gender Ratio
 
-To apply gender-specific model parameters, the parameter set file can include a `GenderRatio` column. If present, the stored parameters correspond to the Male values, while the ratio scales the risk variable `Alpha1` if the gender is set to Female. If a given site applies only to Females (such as ovaries), enter the Female values in the file and specify `Inf` as the `GenderRatio`. Alternatively, if a site applies only to males, enter `0` for `GenderRatio`.
+To apply gender-specific model parameters, the parameter set file can include a `GenderRatio` column. If present, the stored parameters correspond to the Male values, while the ratio scales the risk variable `Alpha1` if the gender is set to Female. If a given site applies only to Females (such as ovaries), enter the Female values in the file and specify `Inf` as the `GenderRatio`. Alternatively, if a site applies only to males, enter `0` for `GenderRatio`. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `GenderRatio` are taken from Table A.4.7 of [[ICRP 103|References]], column 6.
 
 ## UNSCEAR LQ
 
-The following variables must be specified when using the UNSCEAR LQ model: `Alpha1`, `Beta1`, `Alpha2`, `Beta2`. See the [[UNSCEAR LQ]] model page for more information
+The following variables must be specified when using the UNSCEAR LQ model: `Alpha1`, `Beta1`, `Alpha2`, `Beta2`. See the [[UNSCEAR LQ]] model page for more information. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `Alpha1` are taken from Table A.4.7 of [[ICRP 103|References]], column 3 Male values (except for Breast and Ovary).
 
 ## Other File Formats
 
