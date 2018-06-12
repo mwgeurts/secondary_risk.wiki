@@ -2,5 +2,5 @@ Risk dependence on exposed age can be optionally modeled by selecting the "Consi
 
 `mu = exp(GammaE * (AgeE - 30) + GammaA * ln(AgeA / 70))`
 
-Essentially, this equation assumes that the other risk parameters assume an individual exposed at age 30 and followed up at age 70 (this is precisely what is assumed in risk parameters published in ICRP 103 [[(ICRP, 2007)|References]]).
+Essentially, this equation assumes that the other risk parameters assume an individual exposed at age 30 and followed up at age 70 (this is precisely what is assumed in risk parameters published in ICRP 103 [[(ICRP, 2007)|References]], for example).
 
