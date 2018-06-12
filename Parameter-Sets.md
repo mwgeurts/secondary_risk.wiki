@@ -24,7 +24,7 @@ To apply gender-specific model parameters, the parameter set file can include a 
 
 ## UNSCEAR LQ
 
-The following variables must be specified when using the UNSCEAR LQ model: `Alpha1`, `Beta1`, `Alpha2`, `Beta2`. See the [[UNSCEAR LQ]] model page for more information. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `Alpha1` are taken from Table A.4.7 of [[ICRP 103|References]], column 3 Male values (except for Breast and Ovary).
+The following variables must be specified when using the UNSCEAR LQ model: `Alpha1`, `Beta1`, `Alpha2`, `Beta2`. See the [[UNSCEAR LQ]] model page for more information. The [Default Parameters](https://github.com/mwgeurts/secondary_risk/blob/master/parameters/Default_Parameters_(EAR).csv) values for `Alpha1` are taken from Table A.4.7 of [[ICRP 103|References]], column 3 Male values (except for Breast and Ovary). Values for `Beta1` are 0, as insufficient data exists to model this parameter at this time.
 
 ## Other File Formats
 
